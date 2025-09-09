@@ -8,6 +8,8 @@
 import Foundation
 import SwiftUI
 
+// MARK: - Check the sample sidebar for better understanding.
+
 struct SidebarMenuView: View {
     
     var safeArea: UIEdgeInsets

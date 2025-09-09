@@ -9,7 +9,8 @@ import Foundation
 import SwiftUI
 
 
-// The main content view demonstrating the usage of customAnimatedSidebar.
+// MARK: - The main content view demonstrating the usage of customAnimatedSidebar. For Better understanding check this first
+
 struct MainContentView: View {
     // MARK: - State Variables
     

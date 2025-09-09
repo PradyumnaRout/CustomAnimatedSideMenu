@@ -8,6 +8,8 @@
 import Foundation
 import SwiftUI
 
+// MARK: Generice SideMenu Bar
+
 // A custom animated sidebar view that can  wrap any content, menu and background.
 // It supports interactive drag gesture and customizable animation.
 
